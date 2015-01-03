@@ -1,1 +1,1 @@
-Welcome to the macdown wiki!
+Welcome to MacDown’s wiki!
