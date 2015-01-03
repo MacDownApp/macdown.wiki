@@ -17,7 +17,7 @@ This is caused by a bug in CocoaPods 0.35. You need to install an older version 
     gem install cocoapods -v 0.34.4   # Install an older version.
     pod _0.34.4_ install              # Use the older version.
 
-See [this issue](../issues/220) for detailed explanations. If you find this annoying, click the link to the CocoaPods issue and push them to fix this as soon as possible.
+See [this issue](../issues/220) for detailed explanations. If you find this annoying, click [this link](CocoaPods/CocoaPods/issues/2259) and complain. They might need some extra push to fix this as soon as possible.
 
 ### I can’t run `xcode-select` in the terminal.
 
