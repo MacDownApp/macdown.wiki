@@ -19,7 +19,7 @@ $ macdown file.md another_file.md yet_another_file.md
 If you’re an experienced CLI user, you might know the `open -a MacDown file.md` trick. The advantage of this utility over `open -a MacDown` is that it can also be used to create files. So
 
 ~~~bash
-$ macdown foo.md
+$ macdown file.md
 ~~~
 
-will open `foo.md` if it exists, or create a new document with that name if it does not.
+will open `file.md` if it exists, or create a new document with that name if it does not.
