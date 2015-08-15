@@ -10,12 +10,21 @@ Read [this technical note](https://developer.apple.com/library/ios/technotes/tn2
 
 ## Xcode shows error `Command /Applications/.../yacc failed with exit code 1`
 
-This is caused by a bug in CocoaPods 0.35. You need to install an older version of CocoaPods, and use it instead:
+This is caused by a bug in CocoaPods 0.35.x and 0.36.x. You need to install an older version of CocoaPods, and use it instead. We recommend using [Bundler](http://bundler.io/) to deal with this problem:
 
-    gem install cocoapods -v 0.34.4   # Install an older version.
-    pod _0.34.4_ install              # Use the older version.
+    bundle install
+    bundle exec pod install    # Instead of just "pod install"
 
-See [this issue](../issues/220) for detailed explanations. If you find this annoying, click [this link](CocoaPods/CocoaPods/issues/2259) and complain. They might need some extra push to fix this as soon as possible.
+
+## Xcode shows error `ARC forbids Objective-C objects in structs` and `ARC forbids Objective-C objects in unions`
+
+This is caused by an upstream bug in Handlebars-ObjC when working with CocoaPods. The workaround is to use an older version of CocoaPods. We recommend using [Bundler](http://bundler.io/) to deal with this problem:
+
+    bundle install
+    bundle exec pod install    # Instead of just "pod install"
+
+See [this issue](/Bertrand/handlebars-objc/issues/15) for detailed technical information.
+
 
 ## I can’t run `xcode-select` in the terminal.
 
