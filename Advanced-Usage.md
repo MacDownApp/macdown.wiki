@@ -10,6 +10,8 @@ macdown() {
 
 > **Note:** You need to first launch MacDown at least once for this command to work. This registers `com.uranusjr.macdown` to OS X so that `mdfind` recognises MacDown by that identifier.
 
+> You don't need this Bash function if you install MacDown via Homebrew (which creates a soft link for you).
+
 Open files with MacDown:
 
 ~~~bash
