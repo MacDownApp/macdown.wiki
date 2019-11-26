@@ -15,13 +15,15 @@ macdown() {
 Open files with MacDown:
 
 ~~~bash
-$ macdown file.md another_file.md yet_another_file.md
-~~~
-
-If you’re an experienced CLI user, you might know the `open -a MacDown file.md` trick. The advantage of this utility over `open -a MacDown` is that it can also be used to create files. So
-
-~~~bash
 $ macdown file.md
 ~~~
 
 will open `file.md` if it exists, or create a new document with that name if it does not.
+
+You can also open more than one document this way:
+
+~~~bash
+$ macdown file.md another_file.md yet_another_file.md
+~~~
+
+Alternatively, you can use `open -b com.uranusjr.macdown file.md` or `open -a MacDown file.md`. Using the `open` command will *not* launch MacDown if the specified file does not exist, and therefore also won't create an empty document in this case.
